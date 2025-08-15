@@ -1,0 +1,44 @@
+You need to build a "Task Manager App" using the given tech stack but replacing MongoDB with Firebase. 
+
+**Project requirements:**
+1. **Tech Stack:**
+   - Frontend: React.js, Axios, React Router, Tailwind CSS or Bootstrap
+   - Backend: Node.js, Express.js
+   - Database: Firebase Firestore (NOT MongoDB)
+   - Authentication: Firebase Auth (Email/Password)
+   - Environment: dotenv for secrets, CORS for API communication
+   - Deployment: Vercel (frontend), Render/Railway (backend)
+   
+2. **Rules:**
+   - Do NOT mock any Firebase credentials or data.
+   - If you need Firebase API keys, project ID, or any config values, STOP and ask me to provide them.
+   - Store all credentials in `.env` and never hardcode them.
+   - Connect Firebase Firestore for CRUD operations.
+   - Use Firebase Auth for user registration & login.
+   - Make sure tasks are stored under each authenticated user’s collection.
+
+3. **Features:**
+   - Register & login users (Firebase Auth)
+   - Create, read, update, and delete tasks
+   - Each task has: `title`, `description`, `status` (pending/done), `dueDate`, and `createdAt`
+   - Only logged-in users can manage their own tasks
+   - Simple dashboard to list tasks with status filters
+
+4. **Backend:**
+   - Express server with routes for task CRUD and authentication.
+   - Firestore CRUD operations via Firebase Admin SDK.
+   - Middleware to verify Firebase Auth tokens.
+
+5. **Frontend:**
+   - React pages: Login/Register, Dashboard, Task Form
+   - Task list with filtering (all, pending, done)
+   - Axios calls to backend API with Firebase token attached in headers.
+   - Tailwind or Bootstrap for UI.
+
+6. **Important:**
+   - Ask me for Firebase `apiKey`, `authDomain`, `projectId`, `storageBucket`, `messagingSenderId`, `appId` before connecting.
+   - Ask me for a Firebase Admin SDK JSON file for backend and guide me to upload it to the project securely.
+   - Use `.env` to load these configs.
+   - No hardcoded sample data — all operations should be connected to Firebase from the start.
+
+After setup, guide me to run the project locally and then deploy both frontend and backend.
